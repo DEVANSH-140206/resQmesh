@@ -1,0 +1,17 @@
+## =============================================================================
+## ResQMesh Local Environment Configuration Template
+## Copy this file to local.properties and populate your values.
+## DO NOT commit local.properties to version control.
+## =============================================================================
+
+## Location of the Android SDK
+sdk.dir=C:\\Users\\<USER>\\AppData\\Local\\Android\\Sdk
+
+## Supabase Backend Configuration for Gateway Mode (Optional for mesh testing)
+## Replace with your Supabase project URL and anon publishable key:
+supabase.url=https://your-project-id.supabase.co
+supabase.anon.key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.your-anon-publishable-key
+
+## NOTE: No gateway secrets or auth tokens are embedded in the APK.
+## Gateway nodes authenticate dynamically via Supabase Auth using short-lived access
+## tokens after server-side administrative account enrollment.

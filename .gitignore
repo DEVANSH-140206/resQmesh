@@ -1,0 +1,49 @@
+# Android / Gradle
+build/
+app/build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+release-keystore.properties
+
+# Android Studio / IDE
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/shelf/
+*.iml
+
+# OS / Junk / Debug artifacts
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.db
+*.db-wal
+*.db-shm
+
+# Web dashboard (dashboard/)
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+.env
+.env.local
+.env.*
+!.env.example
+
+# Local CLI state
+backend/supabase/.temp/
+dashboard/.netlify/
